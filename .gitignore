@@ -1,0 +1,49 @@
+# ---- Secrets: never commit ----
+.env
+.env.*
+!.env.example
+**/key.properties
+**/*.jks
+**/*.keystore
+**/*.pem
+**/*.p12
+
+# ---- Flutter / Dart ----
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/build/symbols/
+*.symbols
+*.map.json
+
+# ---- Python / server ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+server/.env
+server/**/model.onnx
+server/**/model.safetensors
+server/app/model_registry/**/*.onnx
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# ---- Build outputs / reports ----
+dist/
+build-preview.log
+build-*.log
+*.apk
+*.aab
